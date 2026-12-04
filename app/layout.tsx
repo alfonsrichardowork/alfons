@@ -3,7 +3,6 @@ import type { Metadata, Viewport } from "next"
 import "./globals.css"
 import { Toaster } from "@/components/ui/sonner"
 
-
 export const metadata: Metadata = {
   title: {
     default: "Alfons Portfolio | Next.js, Node.js, React, TypeScript",

@@ -3,8 +3,6 @@ import { Skills } from "@/components/skills"
 import { Contact } from "@/components/contact"
 import { Header } from "@/components/header"
 import { AllWorks } from "@/components/work"
-import { ScrollProgress } from "@/components/ui/scroll-progress"
-import Chat from "@/components/chatbot";
 import { DotPattern } from "@/components/ui/dot-pattern"
 import { cn } from "@/lib/utils"
 
